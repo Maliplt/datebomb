@@ -8,8 +8,6 @@ The exact day your tests will break.
 npx datebomb npm test
 ```
 
-> Not on npm yet. Until then, run it from GitHub: `npx github:Maliplt/datebomb npm test`.
-
 ![datebomb finds a test in dateparser that starts failing on 1 January 2026](assets/demo.svg)
 
 A real run on [dateparser](https://github.com/scrapinghub/dateparser) at commit [`cbe2979`](https://github.com/scrapinghub/dateparser/commit/cbe2979), with "today" set to 10 December 2025. The tests were green that day. The maintainers fixed this one on 8 January 2026, in the [next commit](https://github.com/scrapinghub/dateparser/commit/6b23348).
