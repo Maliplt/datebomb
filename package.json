@@ -1,0 +1,56 @@
+{
+  "name": "datebomb",
+  "version": "0.1.0",
+  "description": "The exact day your tests will break. Runs your test command with a shifted clock and finds the first failing day.",
+  "type": "module",
+  "bin": {
+    "datebomb": "bin/datebomb.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "bin",
+    "src",
+    "preload/node.cjs",
+    "preload/python/sitecustomize.py",
+    "index.d.ts",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "testing",
+    "time-bomb",
+    "clock",
+    "date",
+    "expired",
+    "flaky",
+    "jest",
+    "vitest",
+    "mocha",
+    "node-test",
+    "pytest",
+    "libfaketime",
+    "ci"
+  ],
+  "author": "Maliplt",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Maliplt/datebomb.git"
+  },
+  "homepage": "https://github.com/Maliplt/datebomb#readme",
+  "bugs": {
+    "url": "https://github.com/Maliplt/datebomb/issues"
+  }
+}
