@@ -1,13 +1,14 @@
 # datebomb
 
 [![ci](https://github.com/Maliplt/datebomb/actions/workflows/ci.yml/badge.svg)](https://github.com/Maliplt/datebomb/actions/workflows/ci.yml)
-[![npm](https://img.shields.io/npm/v/datebomb.svg)](https://www.npmjs.com/package/datebomb)
 
 The exact day your tests will break.
 
 ```sh
 npx datebomb npm test
 ```
+
+> Not on npm yet. Until then, run it from GitHub: `npx github:Maliplt/datebomb npm test`.
 
 ![datebomb finds a test in dateparser that starts failing on 1 January 2026](assets/demo.svg)
 
